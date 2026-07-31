@@ -5,7 +5,8 @@
   <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Kelvin+%F0%9F%91%8B;Computer+Engineering+Student+%40+UPenn;Self-Taught+Software+Developer;25%2B+Industry+Certifications+Courses+completed;Turning+coffee+%E2%98%95+into+code;Always+shipping+something+new+%F0%9F%9A%80" alt="Typing SVG" /> </a> <br/> <img src="https://img.shields.io/badge/📍_Location-Philadelphia,_Pennsylvania-6D28D9?style=for-the-badge&labelColor=1a1a2e" /> <img src="https://img.shields.io/badge/🏫_School-Penn_Engineering-06B6D4?style=for-the-badge&labelColor=1a1a2e" /> <img src="https://img.shields.io/badge/🎯_Focus-Robotics_&_AI-10B981?style=for-the-badge&labelColor=1a1a2e" /> </div> <br/> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="4">
 
 ##  About Me
-    
+
+<img src="header.svg" width=100% />
 
 <br clear="right"/>
 
