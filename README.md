@@ -7,6 +7,11 @@
 <a href="https://www.linkedin.com/in/katetteh/">
   <img height="50" src="https://github.com/user-attachments/assets/332e3c06-e7e2-4073-b9e6-f775dd5d8462"/>
 </a>
+<a href="mailto:kelvin.tetteh.addo@gmail.com">
+  <img height="50" src="https://github.com/user-attachments/assets/150ddf58-b224-4a6a-8648-f8fbb68fd6fe"/>
+</a>
+
+
 <!--
 **katetteh/katetteh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
