@@ -6,7 +6,20 @@
 
 ##  About Me
 
-<img src="header.svg" width=100% />
+<div class="about_me_container">
+    <section class="first_child">
+        <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/fb0f271d-59ac-4c10-9bcd-10cfdf401d97" />
+    </section>
+    <section class="second_child">
+        - I am a Self-taught developer & designer, sharpened by formal ivy league engineering training
+        - BSE in Computer Engineering at the University of Pennsylvania
+        - Working full-time as a **Full Stack Developer** at **Soulber**
+        - Background spans **VLSI/FPGA design, IoT systems, and applied ML** — I like working close to the hardware as much as the browser
+        - Currently deep in **Docker, Kubernetes & React Native**
+        - 2022 goal: **20+ projects shipped** and **5 new technologies learned**
+        - Ask me about embedded systems, robotics, ML pipelines, or full-stack web — I've shipped all four
+    </section>
+<div>
 
 <br clear="right"/>
 
