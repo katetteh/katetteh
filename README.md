@@ -5,9 +5,8 @@
   <img height="50" src="https://user-images.githubusercontent.com/46517096/166974368-9798f39f-1f46-499c-b14e-81f0a3f83a06.png"/>
 </a>
 <a href="https://www.linkedin.com/in/katetteh/">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166974368-9798f39f-1f46-499c-b14e-81f0a3f83a06.png"/>
+  <img height="50" src="https://github.com/user-attachments/assets/332e3c06-e7e2-4073-b9e6-f775dd5d8462"/>
 </a>
-
 <!--
 **katetteh/katetteh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
